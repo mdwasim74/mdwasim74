@@ -10,7 +10,14 @@ Currently exploring Python, API development, AI/LLM integration, RAG, and automa
 Always learning, experimenting, and building practical technology solutions.<br>
 
 # 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=flat&logo=yaml&logoColor=151515) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat&logo=jenkins&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=flat&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/Uber-%23000000.svg?style=flat&logo=Uber&logoColor=white)
+AV & Unified Communications
+Cisco Collaboration Microsoft Teams Rooms Q-SYS Biamp Shure Extron Crestron Lightware Dante NETGEAR AV ServiceNow
+
+Development & Automation – Learning / Building
+Python PowerShell Git GitHub REST APIs JSON FastAPI SQLite Linux Bash
+
+AI & Intelligent Systems – Exploring
+LLMs RAG Vector Databases AI Agents Tool Calling ChromaDB AI Automation
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=mdwasim74&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=mdwasim74&theme=merko&hide_border=false)<br/>
