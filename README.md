@@ -10,14 +10,18 @@ Currently exploring Python, API development, AI/LLM integration, RAG, and automa
 Always learning, experimenting, and building practical technology solutions.<br>
 
 # 💻 Tech Stack:
-AV & Unified Communications
-Cisco Collaboration Microsoft Teams Rooms Q-SYS Biamp Shure Extron Crestron Lightware Dante NETGEAR AV ServiceNow
+AV & Unified Communications 
+
+Cisco Collaboration - Microsoft Teams Rooms - Q-SYS - Biamp - Shure - Extron - Crestron - Lightware - Dante - NETGEAR AV - ServiceNow
 
 Development & Automation – Learning / Building
-Python PowerShell Git GitHub REST APIs JSON FastAPI SQLite Linux Bash
+
+Python - PowerShell - Git -GitHub - REST APIs - JSON - FastAPI - SQLite - Linux 
 
 AI & Intelligent Systems – Exploring
-LLMs RAG Vector Databases AI Agents Tool Calling ChromaDB AI Automation
+
+LLMs - RAG - Vector Databases - AI Agents - Tool Calling - ChromaDB AI Automation
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=mdwasim74&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=mdwasim74&theme=merko&hide_border=false)<br/>
